@@ -1,0 +1,27 @@
+<svg width="360" height="120" viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="llmzeugs">
+  <title>llmzeugs</title>
+  <defs>
+    <linearGradient id="lz-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Kiste: die Grabbelkiste fürs KI-Zeug -->
+  <g transform="translate(16 20)">
+    <!-- Deckel -->
+    <path d="M6 26 L40 10 L74 26 L40 42 Z" fill="url(#lz-g)"/>
+    <!-- Korpus -->
+    <path d="M6 26 L40 42 L40 80 L6 64 Z" fill="#4f46e5"/>
+    <path d="M74 26 L40 42 L40 80 L74 64 Z" fill="#0284c7"/>
+    <!-- Prompt-Cursor als Inhalt, blinkt konzeptionell -->
+    <rect x="30" y="50" width="6" height="18" rx="1.5" fill="#e0f2fe"/>
+    <rect x="44" y="50" width="14" height="4" rx="2" fill="#e0f2fe" opacity="0.85"/>
+  </g>
+
+  <!-- Wortmarke -->
+  <text x="112" y="60" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace"
+        font-size="34" font-weight="700" fill="currentColor">llm<tspan fill="url(#lz-g)">zeugs</tspan></text>
+  <text x="113" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace"
+        font-size="12.5" fill="currentColor" opacity="0.6">die Kiste fürs KI-Zeug</text>
+</svg>

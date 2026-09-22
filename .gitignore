@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Lauf-Artefakte der Bauteile (Ergebnis-Reports bleiben lokal)
+refusal-probe/results/*.md
+refusal-probe/results/*.json
+!**/results/.gitkeep
